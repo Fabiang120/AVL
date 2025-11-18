@@ -1,0 +1,10 @@
+C:/Users/Owner/CLionProjects/AVL/cmake-build-debug/CMakeFiles/AVL.dir
+C:/Users/Owner/CLionProjects/AVL/cmake-build-debug/CMakeFiles/Tests.dir
+C:/Users/Owner/CLionProjects/AVL/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/Owner/CLionProjects/AVL/cmake-build-debug/CMakeFiles/rebuild_cache.dir
+C:/Users/Owner/CLionProjects/AVL/cmake-build-debug/_deps/catch2-build/CMakeFiles/edit_cache.dir
+C:/Users/Owner/CLionProjects/AVL/cmake-build-debug/_deps/catch2-build/CMakeFiles/rebuild_cache.dir
+C:/Users/Owner/CLionProjects/AVL/cmake-build-debug/_deps/catch2-build/src/CMakeFiles/Catch2.dir
+C:/Users/Owner/CLionProjects/AVL/cmake-build-debug/_deps/catch2-build/src/CMakeFiles/Catch2WithMain.dir
+C:/Users/Owner/CLionProjects/AVL/cmake-build-debug/_deps/catch2-build/src/CMakeFiles/edit_cache.dir
+C:/Users/Owner/CLionProjects/AVL/cmake-build-debug/_deps/catch2-build/src/CMakeFiles/rebuild_cache.dir
